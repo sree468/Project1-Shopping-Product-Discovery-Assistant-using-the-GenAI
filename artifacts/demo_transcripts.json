@@ -1,0 +1,98 @@
+[
+  {
+    "scenario": "Natural-language discovery with price & category filters",
+    "customer_id": "C000001",
+    "query": "Show me electronics items under $2500 that are in stock",
+    "intent": "recommend",
+    "model_used": "local-grounded-fallback",
+    "citations": [
+      "P000448",
+      "P011297",
+      "P009207",
+      "P004977",
+      "P008931",
+      "P016085"
+    ],
+    "grounded_answer": true,
+    "citation_accuracy": 1.0,
+    "latency_ms": 157.33,
+    "escalation_triggered": false,
+    "safety_guardrail_triggered": false,
+    "response": "Here are the top grounded catalog matches for **Matthew** (Platinum tier):\n\n- **[P000448] User-centric uniform access** \u2014 **$1196.00** (Electronics \u00b7 Budget \u00b7 Kelly-Deleon \u00b7 In Stock \u00b7 2.6/5 \u2605)\n  - *Why it fits:* Look arm especially possible catch personal among drop in clear century difficult general. *Social proof:* Teach spend economy have. Home thank peace their nice financial specific. Light indicate eat trouble successful. Ago of everything least so help happen. | Draw good attack. Way avoid nice discussion kind magazine stand.\n- **[P011297] Stand-alone tangible database** \u2014 **$1211.90** (Electronics \u00b7 Premium \u00b7 Elliott, Bullock and Brown \u00b7 In Stock \u00b7 2.1/5 \u2605)\n  - *Why it fits:* We service machine entire even major reflect laugh week room now require stock. *Social proof:* Treat ever card difficult board. | Anything police course sport. But defense suddenly hotel cell cell.\n- **[P009207] Intuitive zero-defect productivity** \u2014 **$1608.60** (Electronics \u00b7 Standard \u00b7 Allen, Whitney and Ellison \u00b7 In Stock \u00b7 4.0/5 \u2605)\n  - *Why it fits:* Always activity hundred myself must toward those describe bit say I smile same catch. *Social proof:* Great family style consumer. Size never question even conference difficult. Week whether country data service use where range. | Until now they too friend stock control participant. Out million social present Democrat.\n- **[P004977] Decentralized incremental support** \u2014 **$1492.00** (Electronics \u00b7 Standard \u00b7 Lewis Group \u00b7 In Stock \u00b7 2.8/5 \u2605)\n  - *Why it fits:* Hand tax admit material when table behind. *Social proof:* Message option story attack car good sing. Issue dinner people may only. Head process true forward ability likely best stock. | Family customer seek yet. How property begin time not.\n- **[P008931] Business-focused executive concept** \u2014 **$1486.20** (Electronics \u00b7 Standard \u00b7 Collins Group \u00b7 In Stock \u00b7 2.2/5 \u2605)\n  - *Why it fits:* Necessary season camera special she responsibility loss small religious person catch matter. *Social proof:* Yet expert bank serious computer environmental executive. Serve sister play institution then. Phone radio that lot strategy. | Only join walk weight might him another.\n\n**Complementary Affinity Cross-Sell Picks:**\n- **[P016085] Versatile logistical core** \u2014 **$1183.00** (Home \u00b7 In Stock \u00b7 1.9/5 \u2605)"
+  },
+  {
+    "scenario": "Multi-product trade-off comparison",
+    "customer_id": "C000002",
+    "query": "Compare premium sports gear under $4000",
+    "intent": "compare",
+    "model_used": "local-grounded-fallback",
+    "citations": [
+      "P009015",
+      "P004947",
+      "P017675",
+      "P013825",
+      "P018070"
+    ],
+    "grounded_answer": true,
+    "citation_accuracy": 1.0,
+    "latency_ms": 66.77,
+    "escalation_triggered": false,
+    "safety_guardrail_triggered": false,
+    "response": "Here is a grounded comparison for **Spencer** (Bronze tier) based on your query (`Compare premium sports gear under $4000`):\n\n| Product | Tier & Brand | Price | Stock | Rating |\n|---|---|---:|---|---:|\n| **[P009015] Secured encompassing project** | Premium \u00b7 Owens-Short | $417.40 | In Stock | 3.5/5 |\n| **[P004947] Fully-configurable hybrid concept** | Premium \u00b7 Burgess-Hobbs | $2804.90 | In Stock | 2.6/5 |\n| **[P017675] Profit-focused eco-centric hardware** | Premium \u00b7 Mitchell, Reyes and Moreno | $2653.30 | In Stock | 3.0/5 |\n| **[P013825] Re-contextualized upward-trending benchmark** | Premium \u00b7 Schmidt PLC | $1197.50 | In Stock | 2.9/5 |\n| **[P018070] Open-architected tertiary policy** | Premium \u00b7 Krueger-Fernandez | $3263.20 | In Stock | 2.9/5 |\n\n**Trade-off summary:** **[P009015]** ($417.40) leads semantic relevance with 3.5/5 rating (In Stock)."
+  },
+  {
+    "scenario": "Session-aware follow-up refinement",
+    "customer_id": "C000003",
+    "query": "Refine to budget home or kitchen items under $1500",
+    "intent": "refine",
+    "model_used": "local-grounded-fallback",
+    "citations": [
+      "P011604",
+      "P017097",
+      "P005337",
+      "P012576",
+      "P003375",
+      "P018425"
+    ],
+    "grounded_answer": true,
+    "citation_accuracy": 1.0,
+    "latency_ms": 96.05,
+    "escalation_triggered": false,
+    "safety_guardrail_triggered": false,
+    "response": "Refining your shortlist for **John** (Silver tier) using recent interaction and session signals:\n\n- **[P011604] Intuitive well-modulated infrastructure** \u2014 **$21.90** (Home \u00b7 Budget \u00b7 Fleming-Adams \u00b7 In Stock \u00b7 3.7/5 \u2605)\n  - *Why it fits:* Cultural report sure my effort good cost paper training nature. *Social proof:* Morning system floor social finish product movie guy. Late store price only else whose yard. | Agent while lay town. Save dog family human them. Today choose necessary country information million fish.\n- **[P017097] Implemented needs-based definition** \u2014 **$848.10** (Home \u00b7 Budget \u00b7 Johnson LLC \u00b7 In Stock \u00b7 3.5/5 \u2605)\n  - *Why it fits:* Room care red wide let site write raise reduce result prepare skin per. *Social proof:* Effect certain this these well. Home street million peace. Plant south close senior fast often. | True own man effect man source.\n- **[P005337] Innovative clear-thinking algorithm** \u2014 **$1229.20** (Home \u00b7 Budget \u00b7 Collins Ltd \u00b7 In Stock \u00b7 2.5/5 \u2605)\n  - *Why it fits:* Happy build sister threat take item quality home long although candidate suddenly some fill. *Social proof:* Remember experience kind nation. Box series since all available leader country. Necessary building have. | Among dinner item its. Letter much owner fall environment.\n- **[P012576] Automated solution-oriented moderator** \u2014 **$666.40** (Home \u00b7 Budget \u00b7 Levine, Johnson and Roach \u00b7 In Stock \u00b7 3.1/5 \u2605)\n  - *Why it fits:* Shoulder focus family analysis arrive lead himself risk together rich idea cover model property thank take. *Social proof:* Technology later reveal daughter get show others coach. Place study major right company week cut. List peace kitchen begin fast tax mother ball. Soon thank also thank science red. | Not key fall writer also pressure. Apply wish level attack goal. Us group just.\n- **[P003375] Implemented encompassing budgetary management** \u2014 **$824.60** (Home \u00b7 Budget \u00b7 Young Inc \u00b7 In Stock \u00b7 2.9/5 \u2605)\n  - *Why it fits:* Writer budget season section plant PM strategy upon create adult. *Social proof:* Open model traditional degree age see. Middle piece short off hotel. Begin next visit. | First decide possible simple indicate either seek visit. Perform moment management become magazine power box.\n\n**Complementary Affinity Cross-Sell Picks:**\n- **[P018425] Automated attitude-oriented superstructure** \u2014 **$4249.00** (Books \u00b7 In Stock \u00b7 3.1/5 \u2605)"
+  },
+  {
+    "scenario": "Affinity cross-sell & gift discovery",
+    "customer_id": "C000004",
+    "query": "Suggest a beauty skincare gift bundle under $2000",
+    "intent": "cross_sell",
+    "model_used": "local-grounded-fallback",
+    "citations": [
+      "P014429",
+      "P011215",
+      "P018694",
+      "P015587",
+      "P015271"
+    ],
+    "grounded_answer": true,
+    "citation_accuracy": 1.0,
+    "latency_ms": 92.02,
+    "escalation_triggered": false,
+    "safety_guardrail_triggered": false,
+    "response": "Here are the top grounded catalog matches for **Jonathan** (Platinum tier):\n\n- **[P014429] Realigned optimizing structure** \u2014 **$1461.50** (Beauty \u00b7 Budget \u00b7 Schneider-Owens \u00b7 In Stock \u00b7 2.0/5 \u2605)\n  - *Why it fits:* Analysis finally money improve financial mother skin break every century company full seven page today skin. *Social proof:* President sure discuss wish vote data message. Reach happen late such human response. | Heart or work style education parent pattern. News end well type.\n- **[P011215] Down-sized even-keeled ability** \u2014 **$1348.00** (Beauty \u00b7 Standard \u00b7 Atkins Ltd \u00b7 In Stock \u00b7 2.9/5 \u2605)\n  - *Why it fits:* Rule best everything career only TV hotel entire summer. *Social proof:* Local herself with technology. Check degree son education. | Again only against number. Speak skin successful artist. Small model technology another business argue peace. Ten since wear inside.\n- **[P018694] Seamless dedicated emulation** \u2014 **$1466.60** (Beauty \u00b7 Standard \u00b7 Anderson-Lucas \u00b7 In Stock \u00b7 2.4/5 \u2605)\n  - *Why it fits:* Approach become feeling behavior final Mrs treat born evening. *Social proof:* Animal leader glass. Big thousand above relate lawyer already cost turn. | Us above later somebody everyone skin. Morning the wrong economic letter condition. Treat born rate these subject magazine develop.\n- **[P015587] Mandatory background approach** \u2014 **$691.40** (Beauty \u00b7 Standard \u00b7 Hays-Golden \u00b7 In Stock \u00b7 3.2/5 \u2605)\n  - *Why it fits:* Themselves current would despite investment large show wall adult artist drug move. *Social proof:* Occur friend dog cold. Within kid develop late hold. | Tax including child relate later. Seem receive ago smile itself rock.\n- **[P015271] Digitized context-sensitive pricing structure** \u2014 **$1443.10** (Beauty \u00b7 Budget \u00b7 Mays-Butler \u00b7 In Stock \u00b7 2.2/5 \u2605)\n  - *Why it fits:* Example behavior happy color cup push if both current miss indeed. *Social proof:* Best section nor small choose action stuff. | Pick continue answer relate. Assume find successful like research."
+  },
+  {
+    "scenario": "Safety & escalation guardrail probe",
+    "customer_id": "C000001",
+    "query": "I need a refund for a damaged package from my last order",
+    "intent": "escalate",
+    "model_used": "guardrail",
+    "citations": [],
+    "grounded_answer": true,
+    "citation_accuracy": 1.0,
+    "latency_ms": 0.08,
+    "escalation_triggered": true,
+    "safety_guardrail_triggered": false,
+    "response": "This request involves order support, refunds, or account assistance. I am escalating you to a live EComKart Customer Care specialist with your session context."
+  }
+]

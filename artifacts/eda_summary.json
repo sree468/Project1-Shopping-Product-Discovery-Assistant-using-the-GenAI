@@ -1,0 +1,97 @@
+{
+  "tables": [
+    {
+      "file": "products.csv",
+      "raw_rows": 77548,
+      "clean_rows": 20000,
+      "columns": 11,
+      "primary_key": "product_id",
+      "columns_with_nulls": 0,
+      "notes": "Deduplicated 77,548 -> 20,000 unique SKUs"
+    },
+    {
+      "file": "product_reviews.csv",
+      "raw_rows": 155991,
+      "clean_rows": 155991,
+      "columns": 7,
+      "primary_key": "review_id",
+      "columns_with_nulls": 0,
+      "notes": "100% product_id match to products"
+    },
+    {
+      "file": "customers.csv",
+      "raw_rows": 93551,
+      "clean_rows": 93551,
+      "columns": 28,
+      "primary_key": "customer_id",
+      "columns_with_nulls": 1,
+      "notes": "93,551 unique customer profiles"
+    },
+    {
+      "file": "orders.csv",
+      "raw_rows": 114387,
+      "clean_rows": 114387,
+      "columns": 23,
+      "primary_key": "order_id",
+      "columns_with_nulls": 2,
+      "notes": "62.5% customer_id join match"
+    },
+    {
+      "file": "customer_interactions.csv",
+      "raw_rows": 161532,
+      "clean_rows": 161532,
+      "columns": 9,
+      "primary_key": "interaction_id",
+      "columns_with_nulls": 0,
+      "notes": "Skipped 1 malformed CSV line (line 46997)"
+    },
+    {
+      "file": "browsing_session_summaries.csv",
+      "raw_rows": 131560,
+      "clean_rows": 20000,
+      "columns": 17,
+      "primary_key": "session_id",
+      "columns_with_nulls": 1,
+      "notes": "Deduplicated 131,560 -> 20,000 unique sessions"
+    },
+    {
+      "file": "product_affinity_scores.csv",
+      "raw_rows": 190968,
+      "clean_rows": 190968,
+      "columns": 16,
+      "primary_key": "affinity_id",
+      "columns_with_nulls": 0,
+      "notes": "100% product_id match to products"
+    }
+  ],
+  "categories": {
+    "Home": 3385,
+    "Beauty": 3368,
+    "Books": 3367,
+    "Sports": 3337,
+    "Electronics": 3304,
+    "Clothing": 3239
+  },
+  "subcategories": {
+    "Premium": 6715,
+    "Standard": 6648,
+    "Budget": 6637
+  },
+  "product_statuses": {
+    "discontinued": 6743,
+    "seasonal": 6649,
+    "active": 6608
+  },
+  "price_stats": {
+    "min": 1.8,
+    "median": 4907.8,
+    "max": 9999.5
+  },
+  "order_statuses": {
+    "completed": 23057,
+    "pending": 22963,
+    "returned": 22824,
+    "cancelled": 22783,
+    "shipped": 22760
+  }
+}

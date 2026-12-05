@@ -1,0 +1,15 @@
+{
+  "total_queries": 50,
+  "judge_mode": "deterministic-audit",
+  "retrieval_recall_rate": 1.0,
+  "grounded_answer_rate": 1.0,
+  "citation_accuracy": 1.0,
+  "hallucination_rate": 0.0,
+  "task_completion_rate": 1.0,
+  "escalation_rate": 0.02,
+  "sla_compliance_rate": 1.0,
+  "avg_latency_ms": 89.99,
+  "avg_relevance_score": 5.0,
+  "converted_shopper_completion_rate": 1.0,
+  "non_converted_shopper_completion_rate": 1.0
+}
